@@ -1,0 +1,23 @@
+genes analysed: 19525 
+
+=== 1. Observed statistic === 
+r(senescence, GDF11 in senescent) = -0.272 | r(senescence, GDF11 in proliferating) = 0.009 | opposite-sign share = 0.614 
+
+=== 2. Exact permutation null: all 256 within-stratum labelings, everything recomputed under each === 
+strata: 8, each of size 2 
+null distribution: mean -0.112, standard deviation 0.112, 2.5% to 97.5% = -0.281 to 0.073 
+labelings at or below the observed value: 22 of 256, one-sided p = 0.0859 
+mean statistic by number of strata reassigned (Table IV): 
+  swaps       0     1     2     3     4     5     6     7     8 
+  mean r  -0.27 -0.23 -0.19 -0.15 -0.11 -0.07 -0.03  0.02  0.06 
+
+=== 3. Cross-fitted estimate: signature from two blocks, treatment effect from the other two === 
+signature from blk1+blk2, effect from blk3+blk4: r = -0.1566 
+signature from blk3+blk4, effect from blk1+blk2: r = -0.0988 
+signature from blk1+blk3, effect from blk2+blk4: r = -0.1790 
+signature from blk2+blk4, effect from blk1+blk3: r = 0.2662 
+signature from blk1+blk4, effect from blk2+blk3: r = -0.1225 
+signature from blk2+blk3, effect from blk1+blk4: r = -0.1629 
+mean cross-fitted r = -0.076 (range -0.179 to 0.266) 
+
+R 4.3.3, limma 3.58.1 

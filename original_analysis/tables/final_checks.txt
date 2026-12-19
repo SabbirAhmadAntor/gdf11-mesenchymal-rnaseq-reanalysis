@@ -1,0 +1,41 @@
+Final checks
+
+=== 1. tRNA SYNTHETASES + ATF4 TARGETS, GDF11 in proliferating === 
+--- ARS --- 
+VARS1   LFC +3.853  p 0.0000  padj 0.0059 
+IARS1   LFC +0.094  p 0.2766  padj 0.9998 
+LARS1   LFC +0.062  p 0.5548  padj 0.9998 
+MARS1   LFC +0.049  p 0.6987  padj 0.9998 
+AARS1   LFC -0.062  p 0.6773  padj 0.9998 
+CARS1   LFC -0.358  p 0.3435  padj 0.9998 
+EPRS1   LFC +0.023  p 0.7233  padj 0.9998 
+GARS1   LFC +0.061  p 0.5429  padj 0.9998 
+HARS1   LFC -0.005  p 0.9467  padj 0.9998 
+KARS1   LFC +0.037  p 0.6011  padj 0.9998 
+NARS1   LFC +0.129  p 0.2143  padj 0.9998 
+QARS1   LFC -0.004  p 0.9528  padj 0.9998 
+RARS1   LFC +0.138  p 0.0398  padj 0.9998 
+SARS1   LFC +0.095  p 0.5153  padj 0.9998 
+TARS1   LFC +0.064  p 0.6366  padj 0.9998 
+WARS1   LFC +0.002  p 0.9912  padj 0.9998 
+YARS1   LFC +0.029  p 0.8256  padj 0.9998 
+DARS1   LFC +0.129  p 0.2628  padj 0.9998 
+FARSA   LFC +0.065  p 0.4126  padj 0.9998 
+FARSB   LFC -0.017  p 0.8569  padj 0.9998 
+--- ATF4_targets --- 
+ATF4    LFC +0.053  p 0.6653  padj 0.9998 
+DDIT3   LFC +0.093  p 0.8093  padj 0.9998 
+ASNS    LFC +0.150  p 0.6469  padj 0.9998 
+TRIB3   LFC +0.021  p 0.9595  padj 0.9998 
+CEBPB   LFC -0.336  p 0.0653  padj 0.9998 
+SESN2   LFC +0.045  p 0.8038  padj 0.9998 
+Coordinated movement = integrated stress response. VARS1 alone = gene-specific. 
+
+=== 2. FRIDMAN-DOWN: where did the genes go? === 
+FRIDMAN_SENESCENCE_DN    set  13 | in matrix  12 | after filter  12 
+FRIDMAN_SENESCENCE_UP    set  77 | in matrix  77 | after filter  72 
+SAUL_SEN_MAYO            set 124 | in matrix 124 | after filter 110 
+set vs in-matrix gap = symbol mapping loss; in-matrix vs after-filter = expression filtering. 
+
+=== 3. DEG COUNTS AT lfcThreshold = 1 === 
+Senescence, padj<0.05 with |LFC|>1 tested formally: 1253 (vs 11143 at threshold 0) 

@@ -1,0 +1,45 @@
+genes in matrix: 60649 | genes after filter (>= 10 counts in >= 4 samples): 19525 
+
+=== 1. Model comparison (Table I) === 
+Senescence  genes at FDR 0.05: unblocked  9054, blocked 11143 | median |LFC| 0.420, 0.422 | median SE 0.197, 0.140 | nominal p<0.05 (blocked) 60.8% 
+GDF11_prol  genes at FDR 0.05: unblocked     1, blocked     1 | median |LFC| 0.085, 0.085 | median SE 0.197, 0.141 | nominal p<0.05 (blocked) 2.6% 
+GDF11_sen   genes at FDR 0.05: unblocked     0, blocked     0 | median |LFC| 0.052, 0.052 | median SE 0.196, 0.140 | nominal p<0.05 (blocked) 0.5% 
+Interaction genes at FDR 0.05: unblocked     0, blocked     0 | median |LFC| 0.092, 0.091 | median SE 0.278, 0.199 | nominal p<0.05 (blocked) 1.2% 
+senescence genes tested against a twofold change (lfcThreshold = 1): 1253 
+VARS1, GDF11 in proliferating cells: LFC +3.853, adjusted p 0.005927 
+
+=== 2. Leave one block out (same genes, ~ Block + Senescence * Treatment) === 
+without b1: senescence genes 11103 (median SE 0.132) | GDF11 prol. 0 | GDF11 sen. 0 | interaction 0 | VARS1 adjusted p 1 
+without b2: senescence genes  9281 (median SE 0.169) | GDF11 prol. 2 | GDF11 sen. 2 | interaction 5 | VARS1 adjusted p 4.2e-31 
+without b3: senescence genes  8962 (median SE 0.176) | GDF11 prol. 0 | GDF11 sen. 0 | interaction 1 | VARS1 adjusted p 1 
+without b4: senescence genes  9364 (median SE 0.169) | GDF11 prol. 0 | GDF11 sen. 1 | interaction 0 | VARS1 adjusted p 0.531 
+
+=== 3. Equivalence (TOST on the Wald scale, altHypothesis = 'lessAbs', BH FDR 0.05, default independent filtering) === 
+margin 1.5-fold GDF11_prol  equivalent 13257 of 19525 (67.9%) | by expression quartile Q1..Q4: 3.0 73.7 97.0 97.9 
+margin 1.5-fold GDF11_sen   equivalent 13808 of 19525 (70.7%) | by expression quartile Q1..Q4: 5.0 81.7 97.7 98.5 
+margin 1.5-fold Interaction equivalent 11479 of 19525 (58.8%) | by expression quartile Q1..Q4: 0.0 46.5 92.9 95.8 
+margin 2.0-fold GDF11_prol  equivalent 16372 of 19525 (83.9%) | by expression quartile Q1..Q4: 41.2 95.2 99.3 99.7 
+margin 2.0-fold GDF11_sen   equivalent 17117 of 19525 (87.7%) | by expression quartile Q1..Q4: 54.0 97.4 99.5 99.7 
+margin 2.0-fold Interaction equivalent 14449 of 19525 (74.0%) | by expression quartile Q1..Q4: 11.4 87.3 98.5 98.9 
+
+=== 4. Post hoc sensitivity bound (80 percent probability, from the fitted standard errors) === 
+GDF11_prol  nominal 0.395 log2 (1.32-fold) | Bonferroni 0.782 log2 (1.72-fold) | top expression quartile, nominal 0.251 
+GDF11_sen   nominal 0.392 log2 (1.31-fold) | Bonferroni 0.775 log2 (1.71-fold) | top expression quartile, nominal 0.251 
+Interaction nominal 0.557 log2 (1.47-fold) | Bonferroni 1.102 log2 (2.15-fold) | top expression quartile, nominal 0.355 
+
+=== 5. VARS1 diagnostics === 
+raw counts, samples 1..16: 14 472 17 16 38 17 16 18 18 629 11 62 25 282 16 11 
+largest Cook's distance 0.31 (sample 6_S30); DESeq2 cutoff qf(0.99, 7, 9) = 5.61 
+neighboring rows of the matrix (annotation order), raw counts: 
+  ENSG00000252743.1        0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0 
+  ENSG00000228727.9        0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0 
+  ENSG00000235663.1        0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0 
+  ENSG00000204396.11       0    0    0    1    0    0    0    0    0    0    0    0    0    0    0    1 
+  ENSG00000204394.13      14  472   17   16   38   17   16   18   18  629   11   62   25  282   16   11  <- VARS1 
+  ENSG00000201555.1        0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0 
+  ENSG00000204392.11       0    0    0    2    0    0    0    0    0    0    0    0    0    6    0    0 
+  ENSG00000204390.10       0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0 
+  ENSG00000204389.10       2    1    3    1    1    2    1    1    4    0    0    2    4    9    1    3 
+
+wrote results/de_results_blocked_model.csv (19525 genes) 
+R 4.3.3, DESeq2 1.42.0 

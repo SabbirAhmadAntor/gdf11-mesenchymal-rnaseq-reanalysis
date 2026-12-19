@@ -1,0 +1,44 @@
+=== 1. Senescence markers, CPM (Section III-A) === 
+CDKN1A  proliferating   232.6 | senescent  1451.5 | senescence LFC +2.77, adjusted p 1.9e-212 | senescent by block: b1 1853  b2 1467  b3 1395  b4 1091 
+LMNB1   proliferating    50.0 | senescent     8.3 | senescence LFC -2.65, adjusted p 9.4e-46 | senescent by block: b1 4  b2 10  b3 9  b4 10 
+MKI67   proliferating   116.5 | senescent    37.0 | senescence LFC -1.71, adjusted p 5.2e-08 | senescent by block: b1 14  b2 39  b3 45  b4 49 
+IL6     proliferating     4.0 | senescent   643.5 | senescence LFC +7.32, adjusted p 1.1e-26 | senescent by block: b1 128  b2 831  b3 890  b4 725 
+CXCL8   proliferating    19.7 | senescent  3439.2 | senescence LFC +7.31, adjusted p 3.2e-106 | senescent by block: b1 934  b2 4201  b3 4991  b4 3631 
+MMP3    proliferating     5.3 | senescent   728.3 | senescence LFC +6.68, adjusted p 6.5e-17 | senescent by block: b1 62  b2 1221  b3 1104  b4 526 
+CDKN2A  proliferating     1.0 | senescent     1.0 | senescence LFC +0.25, adjusted p 0.23 | senescent by block: b1 1  b2 1  b3 1  b4 1 
+
+=== 2. Senescence gene-set scores (Section III-A, Fig. 2) === 
+SAUL_SEN_MAYO          set 124 genes, 110 used | all samples: senescent +0.463, proliferating -0.463, Welch p 2.97e-07 | GDF11 within senescent, Welch p 0.822 
+FRIDMAN_SENESCENCE_UP  set  77 genes,  72 used | all samples: senescent +0.205, proliferating -0.205, Welch p 0.00257 | GDF11 within senescent, Welch p 0.995 
+FRIDMAN_SENESCENCE_DN  set  13 genes,  12 used | all samples: senescent -0.266, proliferating +0.266, Welch p 0.000937 | GDF11 within senescent, Welch p 0.985 
+
+=== 3. Pathway expression (Table III). CPM = mean over 16 libraries; percentile among 19525 genes; median CPM 7.5 === 
+ACVR2A  CPM    4.4 | percentile 44.9 | proliferating    4.7, senescent    4.1 | senescence LFC -0.24, adjusted p 0.023 
+ACVR2B  CPM    2.2 | percentile 39.1 | proliferating    1.7, senescent    2.6 | senescence LFC +0.62, adjusted p 2.5e-05 
+ACVR1B  CPM   38.8 | percentile 74.9 | proliferating   34.8, senescent   42.7 | senescence LFC +0.34, adjusted p 7.4e-06 
+TGFBR1  CPM   64.7 | percentile 84.0 | proliferating   43.1, senescent   86.4 | senescence LFC +1.09, adjusted p 6.2e-15 
+SMAD2   CPM   73.9 | percentile 86.0 | proliferating   76.0, senescent   71.7 | senescence LFC -0.05, adjusted p 0.44 
+SMAD3   CPM  137.5 | percentile 92.9 | proliferating  151.9, senescent  123.1 | senescence LFC -0.31, adjusted p 0.001 
+SMAD4   CPM   46.8 | percentile 78.3 | proliferating   55.6, senescent   38.0 | senescence LFC -0.52, adjusted p 2.8e-17 
+GDF11   CPM   21.2 | percentile 63.7 | proliferating   19.0, senescent   23.4 | senescence LFC +0.32, adjusted p 0.0051 
+FST     CPM  170.1 | percentile 94.6 | proliferating   81.5, senescent  258.6 | senescence LFC +1.55, adjusted p 7e-22 
+FSTL3   CPM   51.3 | percentile 79.9 | proliferating   52.8, senescent   49.8 | senescence LFC +0.04, adjusted p 0.84 
+
+=== 4. Canonical SMAD targets under GDF11 === 
+SERPINE1 proliferating: LFC +0.03, p 0.95 | senescent: LFC -0.09, p 0.86 
+SMAD7    proliferating: LFC -0.07, p 0.73 | senescent: LFC -0.06, p 0.74 
+SKIL     proliferating: LFC +0.18, p 0.38 | senescent: LFC -0.00, p 0.98 
+PMEPA1   proliferating: LFC +0.58, p 0.41 | senescent: LFC -0.28, p 0.50 
+JUNB     proliferating: LFC -0.15, p 0.35 | senescent: LFC +0.01, p 0.97 
+CDKN2B   proliferating: LFC -0.01, p 0.92 | senescent: LFC +0.01, p 0.93 
+
+=== 5. Aminoacyl-tRNA synthetases and ATF4 targets, GDF11 in proliferating cells === 
+19 other cytoplasmic synthetases: LFC range -0.36 to +0.14, smallest adjusted p 1.000 
+VARS1  LFC +3.85, p 3e-07 
+VARS2  not in the filtered gene set (undetected) 
+ATF4   LFC +0.05, p 0.67 
+DDIT3  LFC +0.09, p 0.81 
+ASNS   LFC +0.15, p 0.65 
+TRIB3  LFC +0.02, p 0.96 
+
+wrote results/senescence_scores.csv 

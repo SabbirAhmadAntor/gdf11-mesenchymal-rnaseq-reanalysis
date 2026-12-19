@@ -1,0 +1,11 @@
+GSE287646 figures + GSEA permutation
+Genes: 19525 
+
+=== GSEA FALSE-POSITIVE RATE === 
+Observed significant Hallmark sets: young arm 13, senescent arm 6 
+Permuted labels, young arm:     median 16.0  mean 15.8  range 9-24  frac>=obs 0.750 
+Permuted labels, senescent arm: median 9.0  mean 9.6  range 1-19 
+Hallmark sets 'significant' under randomised labels quantify the FP rate of 
+gene-permutation GSEA on correlated gene families at this sample size. 
+
+Figures written as TIFF/LZW at 300 dpi, 7.5 in wide. Done. 

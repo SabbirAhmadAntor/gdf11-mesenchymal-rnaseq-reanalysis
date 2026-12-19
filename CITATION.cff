@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper as below."
+type: software
+title: 'Code and results for "GDF11 Elicits a Negligible Transcriptional Response in an Immortalized Human Mesenchymal Stem Cell Model" (re-analysis of GEO GSE287646)'
+version: "1.1.0"
+doi: "10.5281/zenodo.24271893"
+date-released: 2026-11-16
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: "Antor"
+    given-names: "Sabbir Ahmad"
+    affiliation: "Shahjalal University of Science and Technology"
+    orcid: "https://orcid.org/0009-0008-4020-2316"
+  - family-names: "Mahmud"
+    given-names: "Muktadir Al"
+    affiliation: "Shahjalal University of Science and Technology"
+  - family-names: "Soash"
+    given-names: "Md Abu Sadat"
+    affiliation: "Shahjalal University of Science and Technology"
+  - family-names: "Bakul"
+    given-names: "Md. Mainul Hossain"
+    affiliation: "Shahjalal University of Science and Technology"
+  - family-names: "Arpa"
+    given-names: "Nahian Kabir"
+    affiliation: "Shahjalal University of Science and Technology"
+  - family-names: "Biswas"
+    given-names: "Gokul Chandra"
+    affiliation: "Shahjalal University of Science and Technology"
+    orcid: "https://orcid.org/0000-0001-9097-6426"
+preferred-citation:
+  type: conference-paper
+  title: "GDF11 elicits a negligible transcriptional response in an immortalized human mesenchymal stem cell model"
+  authors:
+    - family-names: "Antor"
+      given-names: "Sabbir Ahmad"
+      affiliation: "Shahjalal University of Science and Technology"
+      orcid: "https://orcid.org/0009-0008-4020-2316"
+    - family-names: "Mahmud"
+      given-names: "Muktadir Al"
+      affiliation: "Shahjalal University of Science and Technology"
+    - family-names: "Soash"
+      given-names: "Md Abu Sadat"
+      affiliation: "Shahjalal University of Science and Technology"
+    - family-names: "Bakul"
+      given-names: "Md. Mainul Hossain"
+      affiliation: "Shahjalal University of Science and Technology"
+    - family-names: "Arpa"
+      given-names: "Nahian Kabir"
+      affiliation: "Shahjalal University of Science and Technology"
+    - family-names: "Biswas"
+      given-names: "Gokul Chandra"
+      affiliation: "Shahjalal University of Science and Technology"
+      orcid: "https://orcid.org/0000-0001-9097-6426"
+  year: 2026
+  conference:
+    name: "2026 International Conference on Recent Progresses in Science, Engineering and Technology (ICRPSET)"
+    location: "University of Rajshahi"
+    country: BD
+    date-start: 2026-12-08
+    date-end: 2026-12-09
+  notes: "Accepted after peer review and presented at the 2026 International Conference on Recent Progresses in Science, Engineering and Technology (ICRPSET), University of Rajshahi, Bangladesh, December 8-9, 2026."

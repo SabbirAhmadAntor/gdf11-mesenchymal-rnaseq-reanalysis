@@ -1,0 +1,40 @@
+Files copied from the original analysis folder
+
+scripts/
+  camera_and_blocknull.R
+  camera_sensitivity.R
+  final_checks.R
+  fix_perm.R
+  fst_vars1.R
+  gsea_exchangeability.R
+  patch_v3.R
+  receptor_check.R
+  receptor_context.R
+  run_analysis_v2.R
+  run_diagnostics_v3.R
+  run_figures_v4.R
+  table1_stats.R
+  vars1_diag.R
+
+tables/
+  S1_senescence_DE.csv
+  camera_blocknull.log
+  camera_blocknull.txt
+  camera_sensitivity.log
+  camera_sensitivity.txt
+  crossfit_reversal.csv
+  final_checks.log
+  final_checks.txt
+  fst_vars1.log
+  fst_vars1.txt
+  gsea_permutation.csv
+  permutation_null.csv
+  receptor_check.log
+  receptor_check.txt
+  receptor_context.log
+  receptor_context.txt
+  report_diagnostics.txt
+  report_figures.txt
+  table1_model_comparison.csv
+  vars1_diag.log
+  vars1_diag.txt

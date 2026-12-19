@@ -1,0 +1,22 @@
+CAMERA sensitivity
+
+=== A. inter-gene correlation: preset 0.01 vs estimated from data === 
+preset 0.01  young  sets FDR<0.05:  3   top: HALLMARK_OXIDATIVE_PHOSPHORYLATION (FDR 3.32e-07) 
+preset 0.01  sen    sets FDR<0.05:  0   top: HALLMARK_PANCREAS_BETA_CELLS (FDR 0.72) 
+estimated    young  sets FDR<0.05:  0   top: HALLMARK_WNT_BETA_CATENIN_SIGNALING (FDR 0.924) 
+estimated    sen    sets FDR<0.05:  0   top: HALLMARK_PANCREAS_BETA_CELLS (FDR 0.978) 
+
+If the three sets vanish when the correlation is estimated, the preset was 
+doing the work and the result should not be reported as signal. 
+
+=== B. are the three sets just high-expression sets? === 
+all genes: median log-CPM 2.83 
+HALLMARK_OXIDATIVE_PHOSPHORYLATION     median log-CPM 5.76 
+HALLMARK_MYC_TARGETS_V1                median log-CPM 6.89 
+HALLMARK_MTORC1_SIGNALING              median log-CPM 6.19 
+
+mean moderated t for GDF11-in-young, by expression quartile: 
+    Q1     Q2     Q3     Q4 
+-0.038 -0.039  0.099  0.143  
+A gradient across quartiles indicates an expression-level artifact rather than 
+pathway biology, since these three sets sit in the top quartile. 

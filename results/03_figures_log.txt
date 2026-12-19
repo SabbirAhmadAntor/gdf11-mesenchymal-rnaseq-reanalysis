@@ -1,0 +1,2 @@
+PCA: PC1 86.7%, PC2 8.3% of variance
+wrote figures/Fig1_PCA.png, Fig2_SenescenceScores.png, Fig3_GDF11_null.png, Fig4_Volcano.png

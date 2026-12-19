@@ -1,0 +1,16 @@
+Receptor expression in context
+All expressed genes: median 7.52 CPM; 25th pct 0.45; 10th pct 0.13 
+ACVR2A       4.4 CPM   percentile 44.9 
+ACVR2B       2.2 CPM   percentile 39.1 
+ACVR1B      38.8 CPM   percentile 74.9 
+ACVR1C       2.4 CPM   percentile 39.8 
+TGFBR1      64.7 CPM   percentile 84.0 
+TGFBR2     479.8 CPM   percentile 98.4 
+SMAD2       73.9 CPM   percentile 86.0 
+SMAD3      137.5 CPM   percentile 92.9 
+SMAD4       46.8 CPM   percentile 78.3 
+GDF11       21.2 CPM   percentile 63.7 
+MSTN     filtered out (below 10 counts in 4 samples) 
+FST        170.1 CPM   percentile 94.5 
+
+Percentile is the share of expressed genes below this level. 

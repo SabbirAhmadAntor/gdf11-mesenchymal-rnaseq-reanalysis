@@ -1,0 +1,9 @@
+"model","contrast","n_sig","med_lfc","med_se"
+"unblocked","Senescence",9054,0.42,0.197
+"unblocked","GDF11 proliferating",1,0.085,0.197
+"unblocked","GDF11 senescent",0,0.052,0.196
+"unblocked","Interaction",0,0.092,0.278
+"blocked","Senescence",11143,0.422,0.14
+"blocked","GDF11 proliferating",1,0.085,0.141
+"blocked","GDF11 senescent",0,0.052,0.14
+"blocked","Interaction",0,0.091,0.199

@@ -1,0 +1,32 @@
+CAMERA + block null
+
+=== 1. CAMERA: competitive test accounting for inter-gene correlation === 
+Hallmark sets testable: 50 
+
+--- gdf_young --- sets at FDR 0.05: 3 
+                                    NGenes Direction   PValue      FDR
+HALLMARK_OXIDATIVE_PHOSPHORYLATION     198        Up 6.64e-09 3.32e-07
+HALLMARK_MYC_TARGETS_V1                197        Up 4.38e-07 1.10e-05
+HALLMARK_MTORC1_SIGNALING              197        Up 2.42e-04 4.03e-03
+HALLMARK_E2F_TARGETS                   200        Up 5.21e-03 6.51e-02
+HALLMARK_WNT_BETA_CATENIN_SIGNALING     34      Down 7.31e-03 7.07e-02 
+
+--- gdf_sen --- sets at FDR 0.05: 0 
+                                   NGenes Direction PValue  FDR
+HALLMARK_PANCREAS_BETA_CELLS           20        Up 0.0454 0.72
+HALLMARK_ALLOGRAFT_REJECTION          124        Up 0.0652 0.72
+HALLMARK_MYC_TARGETS_V1               197        Up 0.0662 0.72
+HALLMARK_E2F_TARGETS                  200        Up 0.0797 0.72
+HALLMARK_INTERFERON_ALPHA_RESPONSE     94        Up 0.0966 0.72 
+
+INTERPRETATION: zero sets at FDR 0.05 upgrades the null from 'no single gene' 
+to 'no coordinated pathway-level signal' by a test that handles gene correlation. 
+
+=== 2. BLOCK NULL: is 11,143 an artifact of adding any 3-df factor? === 
+unblocked 8535   true block 11196 
+random balanced blocks: median 8212  mean 8344  range 7696-9411  frac >= true 0.000 
+
+=== 3. Is the gain just block 1? === 
+block1-vs-rest (1 df) 10265   full 4-level block (3 df) 11196   unblocked 8535 
+If block1-vs-rest recovers most of the gain, the structure is one aberrant 
+replicate rather than a four-block design. Report whichever is true. 

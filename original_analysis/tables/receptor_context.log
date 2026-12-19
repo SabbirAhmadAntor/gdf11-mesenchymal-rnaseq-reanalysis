@@ -1,0 +1,27 @@
+All expressed genes: median 7.52 CPM; 25th pct 0.45; 10th pct 0.13 
+'select()' returned 1:1 mapping between keys and columns
+ACVR2A       4.4 CPM   percentile 44.9 
+'select()' returned 1:1 mapping between keys and columns
+ACVR2B       2.2 CPM   percentile 39.1 
+'select()' returned 1:1 mapping between keys and columns
+ACVR1B      38.8 CPM   percentile 74.9 
+'select()' returned 1:1 mapping between keys and columns
+ACVR1C       2.4 CPM   percentile 39.8 
+'select()' returned 1:1 mapping between keys and columns
+TGFBR1      64.7 CPM   percentile 84.0 
+'select()' returned 1:1 mapping between keys and columns
+TGFBR2     479.8 CPM   percentile 98.4 
+'select()' returned 1:1 mapping between keys and columns
+SMAD2       73.9 CPM   percentile 86.0 
+'select()' returned 1:1 mapping between keys and columns
+SMAD3      137.5 CPM   percentile 92.9 
+'select()' returned 1:1 mapping between keys and columns
+SMAD4       46.8 CPM   percentile 78.3 
+'select()' returned 1:1 mapping between keys and columns
+GDF11       21.2 CPM   percentile 63.7 
+'select()' returned 1:1 mapping between keys and columns
+MSTN     filtered out (below 10 counts in 4 samples) 
+'select()' returned 1:1 mapping between keys and columns
+FST        170.1 CPM   percentile 94.5 
+
+Percentile is the share of expressed genes below this level. 

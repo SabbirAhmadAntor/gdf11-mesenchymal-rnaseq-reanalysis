@@ -1,0 +1,19 @@
+FST/FSTL3 and VARS1
+
+=== ANTAGONISTS: senescent vs proliferating === 
+FST      Young    81.5  Senescent   258.6   LFC +1.55  padj 7.04e-22 
+FSTL3    Young    52.8  Senescent    49.8   LFC +0.04  padj 0.845 
+WFIKKN2  not expressed after filtering 
+GDF11    Young    19.0  Senescent    23.4   LFC +0.32  padj 0.00507 
+ACVR2A   Young     4.7  Senescent     4.1   LFC -0.24  padj 0.0225 
+ACVR2B   Young     1.7  Senescent     2.6   LFC +0.62  padj 2.49e-05 
+Higher antagonist in the senescent arm would predict the weaker response seen there. 
+
+=== VARS1 per-sample normalised counts === 
+Young Control      16  34  21  21 
+Young GDF11        576  20  703  275 
+Senescent Control  15  17  11  16 
+Senescent GDF11    20  16  38  10 
+
+VARS1 LFC +3.853  padj 0.005927   baseMean 113.1 
+cooksCutoff active by default; p is not NA, so DESeq2 did not flag it as an outlier. 

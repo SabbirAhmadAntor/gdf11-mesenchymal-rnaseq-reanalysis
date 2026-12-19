@@ -1,0 +1,68 @@
+Found 1 file(s)
+GSE287646_series_matrix.txt.gz
+
+=== SAMPLE TITLES AS DEPOSITED === 
+GSM8749322  |  MCS, MMC-/GDF-, rep1 
+GSM8749323  |  MCS, MMC-/GDF+, rep1 
+GSM8749324  |  MCS, MMC+/GDF-, rep1 
+GSM8749325  |  MCS, MMC+/GDF+, rep1 
+GSM8749326  |  MCS, MMC-/GDF-, rep2 
+GSM8749327  |  MCS, MMC-/GDF+, rep2 
+GSM8749328  |  MCS, MMC+/GDF-, rep2 
+GSM8749329  |  MCS, MMC+/GDF+, rep2 
+GSM8749330  |  MCS, MMC-/GDF-, rep3 
+GSM8749331  |  MCS, MMC-/GDF+, rep3 
+GSM8749332  |  MCS, MMC+/GDF-, rep3 
+GSM8749333  |  MCS, MMC+/GDF+, rep3 
+GSM8749334  |  MCS, MMC-/GDF-, rep4 
+GSM8749335  |  MCS, MMC-/GDF+, rep4 
+GSM8749336  |  MCS, MMC+/GDF-, rep4 
+GSM8749337  |  MCS, MMC+/GDF+, rep4 
+
+=== GDF11 RECEPTORS AND SMADs (mean CPM by group) === 
+'select()' returned 1:1 mapping between keys and columns
+ACVR1B   Senescent Control=43.2  Senescent GDF11=42.1  Young Control=35.4  Young GDF11=34.3 
+'select()' returned 1:1 mapping between keys and columns
+ACVR1C   Senescent Control=2.7  Senescent GDF11=2.9  Young Control=2.0  Young GDF11=2.0 
+'select()' returned 1:1 mapping between keys and columns
+ACVR2A   Senescent Control=4.1  Senescent GDF11=4.1  Young Control=5.1  Young GDF11=4.4 
+'select()' returned 1:1 mapping between keys and columns
+ACVR2B   Senescent Control=2.7  Senescent GDF11=2.5  Young Control=1.8  Young GDF11=1.7 
+'select()' returned 1:1 mapping between keys and columns
+TGFBR1   Senescent Control=85.8  Senescent GDF11=87.0  Young Control=42.1  Young GDF11=44.1 
+'select()' returned 1:1 mapping between keys and columns
+SMAD2    Senescent Control=71.4  Senescent GDF11=72.0  Young Control=76.1  Young GDF11=75.9 
+'select()' returned 1:1 mapping between keys and columns
+SMAD3    Senescent Control=122.7  Senescent GDF11=123.5  Young Control=155.8  Young GDF11=148.1 
+'select()' returned 1:1 mapping between keys and columns
+SMAD4    Senescent Control=38.2  Senescent GDF11=37.8  Young Control=56.4  Young GDF11=54.9 
+'select()' returned 1:1 mapping between keys and columns
+TGFBR2   Senescent Control=574.3  Senescent GDF11=572.4  Young Control=392.4  Young GDF11=380.2 
+
+Below ~1 CPM means the receptor is effectively absent and the null is about the model. 
+
+=== CANONICAL TGF-beta / SMAD TARGETS: GDF11 effect === 
+estimating size factors
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+'select()' returned 1:1 mapping between keys and columns
+SERPINE1  young LFC +0.032 (p 0.949)   senescent LFC -0.088 (p 0.863) 
+SMAD7     young LFC -0.066 (p 0.726)   senescent LFC -0.061 (p 0.744) 
+SKIL      young LFC +0.179 (p 0.384)   senescent LFC -0.005 (p 0.981) 
+PMEPA1    young LFC +0.581 (p 0.411)   senescent LFC -0.282 (p 0.504) 
+JUNB      young LFC -0.150 (p 0.349)   senescent LFC +0.006 (p 0.971) 
+CDKN2B    young LFC -0.010 (p 0.922)   senescent LFC +0.009 (p 0.930) 
+
+Consistent small positive shifts suggest weak ligand engagement; nothing moving 
+suggests the ligand was inactive by collection time. 
+
+=== THE ONE SIGNIFICANT GENE === 
+'select()' returned 1:1 mapping between keys and columns
+VARS1  LFC +3.853  padj 0.005927 
+
+=== FRIDMAN-DOWN MAPPING LOSS === 
+Genes surviving the count filter: 19525 of 60,649 
+Check whether the 12/? shortfall is filtering or symbol mapping. 

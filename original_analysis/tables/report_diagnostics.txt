@@ -1,0 +1,55 @@
+GSE287646 diagnostics
+Run date: 2026-08-23 16:36:32.365562 
+Genes analysed: 19525 
+
+=== 1. REVERSAL STATISTIC: OBSERVED vs EXACT PERMUTATION NULL === 
+Observed (voom): r(sen,gdf_sen) = -0.272   r(sen,gdf_young) = 0.009   opposite-sign = 0.614 
+Strata (expect 8 of size 2): 8 | sizes 2 
+Permutation null: mean -0.112  sd 0.112  2.5%..97.5% = -0.281..0.073 
+One-sided p = 0.0859  [n = 256 permutations] 
+
+=== 2. CROSS-FITTED REVERSAL: signature and effect from DIFFERENT blocks === 
+ discovery estimation       r opposite_sign
+ blk1+blk2  blk3+blk4 -0.1566         0.594
+ blk3+blk4  blk1+blk2 -0.0988         0.557
+ blk1+blk3  blk2+blk4 -0.1790         0.564
+ blk2+blk4  blk1+blk3  0.2662         0.484
+ blk1+blk4  blk2+blk3 -0.1225         0.535
+ blk2+blk3  blk1+blk4 -0.1629         0.609 
+Mean cross-fitted r = -0.076 (sd 0.170) 
+
+=== 3. MINIMUM DETECTABLE EFFECT SIZE, GDF11 in senescent MSCs === 
+alpha = 0.05       median MDE = 0.39 log2FC (1.31-fold)  80% of genes below 1.00 
+alpha = 2.56e-06   median MDE = 0.78 log2FC (1.71-fold)  80% of genes below 1.97 
+
+MDE by expression quartile (alpha = 0.05): 
+ Q1 low      Q2      Q3 Q4 high 
+   1.23    0.51    0.28    0.25  
+
+=== 4. SENESCENCE SCORING AGAINST PUBLISHED GENE SETS === 
+SAUL_SEN_MAYO            110 genes matched 
+FRIDMAN_SENESCENCE_UP     72 genes matched 
+FRIDMAN_SENESCENCE_DN     12 genes matched 
+
+Mean score by group: 
+
+=== 4. SENESCENCE SCORING (patched) === 
+SAUL_SEN_MAYO            110 genes 
+FRIDMAN_SENESCENCE_UP     72 genes 
+FRIDMAN_SENESCENCE_DN     12 genes 
+
+Mean z-score by group: 
+             Group SAUL_SEN_MAYO FRIDMAN_SENESCENCE_UP FRIDMAN_SENESCENCE_DN
+ Senescent Control         0.477                 0.205                -0.268
+   Senescent GDF11         0.449                 0.206                -0.264
+     Young Control        -0.457                -0.204                 0.255
+       Young GDF11        -0.469                -0.206                 0.277 
+SAUL_SEN_MAYO            sen vs young: t=-16.60 p=2.97e-07  |  GDF11 within senescent: t= 0.23 p=0.822 
+FRIDMAN_SENESCENCE_UP    sen vs young: t= -3.67 p=0.00257  |  GDF11 within senescent: t=-0.01 p=0.995 
+FRIDMAN_SENESCENCE_DN    sen vs young: t=  4.44 p=0.000937  |  GDF11 within senescent: t=-0.02 p=0.985 
+
+=== 5. GSEA ASYMMETRY DIAGNOSTIC === 
+gdf_young  frac p<0.05 = 0.0257 (null 0.05)  sd(stat) = 0.864  median|LFC| = 0.085 
+gdf_sen    frac p<0.05 = 0.0051 (null 0.05)  sd(stat) = 0.605  median|LFC| = 0.052 
+
+Patch done. 

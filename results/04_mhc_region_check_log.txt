@@ -1,0 +1,60 @@
+=== 1. Ribosomal protein genes: RPS18 is inside the MHC region, the others are elsewhere === 
+RPS18    6p21.32          reads per library      3 to     67 | median CPM     0.10 | raw counts: 11 10 9 5 23 9 8 8 7 15 67 16 5 5 3 11 
+RPS3     11q13.4          reads per library  56711 to 146990 | median CPM   943.78 | raw counts: 82455 80945 72705 56711 146990 113292 77917 85234 83443 115874 79519 129494 97643 87976 66412 73716 
+RPS6     9p22.1           reads per library  70312 to 155848 | median CPM  1009.59 | raw counts: 90233 90175 88552 70312 155848 112915 78689 98998 90320 131260 84562 145378 97399 95836 79377 85640 
+RPL13    16q24.3          reads per library  67675 to 145401 | median CPM  1001.83 | raw counts: 91363 85765 86471 67675 145401 114718 86035 95056 83907 113489 82267 135980 99823 93007 71075 81253 
+RPS12    6q23.2           reads per library  43340 to  87941 | median CPM   642.61 | raw counts: 54071 48086 55359 43340 81955 66022 54801 62787 55065 72430 56890 87941 57286 54353 53867 57956 
+
+=== 2. Tubulin genes: TUBB is inside the MHC region === 
+TUBB     6p21.33          reads per library      5 to     27 | median CPM     0.15 | raw counts: 5 12 22 8 18 12 7 14 14 12 10 11 27 21 6 14 
+TUBB4B   9q34.3           reads per library  21780 to  71748 | median CPM   341.22 | raw counts: 29702 39162 27790 21780 71748 45243 25860 29192 45945 47240 25712 40157 67253 54623 22742 23036 
+TUBA1B   12q13.12         reads per library  51018 to 238076 | median CPM   892.54 | raw counts: 86523 117681 64911 51018 238076 151507 56782 65678 155810 159302 57764 92732 235455 194224 52903 55444 
+
+=== 3. Other constitutive genes inside the MHC region === 
+DDX39B   6p21.33          reads per library      2 to     14 | median CPM     0.05 | raw counts: 6 2 4 7 6 3 5 8 2 4 4 14 4 4 7 3 
+CLIC1    6p21.33          reads per library      2 to     20 | median CPM     0.10 | raw counts: 8 3 6 3 9 7 2 10 11 20 8 18 13 4 12 9 
+CSNK2B   6p21.33          reads per library      3 to     15 | median CPM     0.09 | raw counts: 6 5 7 13 13 8 11 5 9 6 3 15 8 3 11 11 
+LSM2     6p21.33          reads per library      0 to      6 | median CPM     0.00 | raw counts: 0 0 0 2 0 0 0 0 0 0 0 0 0 6 0 0 
+HSPA1A   6p21.33          reads per library      0 to      9 | median CPM     0.01 | raw counts: 2 1 3 1 1 2 1 1 4 0 0 2 4 9 1 3 
+HSPA1B   6p21.33          reads per library      0 to     13 | median CPM     0.02 | raw counts: 4 0 9 0 13 0 2 2 6 2 1 1 1 0 2 1 
+NEU1     6p21.33          reads per library      0 to      3 | median CPM     0.00 | raw counts: 0 0 1 0 0 1 1 1 0 0 1 0 1 0 3 3 
+EHMT2    6p21.33          reads per library      0 to     13 | median CPM     0.03 | raw counts: 1 4 3 1 13 0 2 3 4 7 3 0 1 3 2 0 
+TAPBP    6p21.32          reads per library      1 to     13 | median CPM     0.07 | raw counts: 4 4 13 6 3 5 5 6 1 7 11 6 7 9 6 8 
+SLC39A7  6p21.32          reads per library      0 to      3 | median CPM     0.01 | raw counts: 1 0 0 2 2 3 0 1 0 0 1 1 1 0 1 0 
+ABCF1    6p21.33          reads per library      1 to     47 | median CPM     0.08 | raw counts: 5 9 45 10 9 5 1 5 8 2 7 11 9 2 47 3 
+FLOT1    6p21.33          reads per library      7 to     54 | median CPM     0.19 | raw counts: 18 11 7 17 20 16 15 54 12 23 36 12 12 8 13 26 
+VARS2    6p21.33          reads per library      0 to      4 | median CPM     0.00 | raw counts: 0 0 3 0 0 0 0 0 0 1 0 0 4 0 1 0 
+
+=== 4. Polymorphic HLA class I genes in the same region keep their reads === 
+HLA-A    6p22.1           reads per library  17444 to  45900 | median CPM   304.79 | raw counts: 24277 17958 38988 30548 24877 17444 26563 29541 17921 17799 30377 45900 20020 17536 32388 35976 
+HLA-B    6p21.33          reads per library  30831 to 103838 | median CPM   638.83 | raw counts: 43267 33107 91465 72184 49816 34957 65815 71772 35361 36078 69290 103838 37183 30831 76059 93375 
+HLA-C    6p21.33          reads per library  11715 to  29563 | median CPM   199.26 | raw counts: 16305 11715 22645 17865 18292 11834 16684 20493 12590 13747 18763 29563 14305 14319 20719 23730 
+
+=== 5. Single-library spikes among the residual counts in the region === 
+BAG6     6p21.33          reads per library     23 to    549 | median CPM     0.50 | raw counts: 41 26 48 33 53 42 40 39 43 53 45 79 549 23 33 45 
+GNL1     6p21.33          reads per library      0 to    102 | median CPM     0.02 | raw counts: 3 1 2 1 0 102 1 1 4 2 5 0 3 2 2 5 
+
+=== 6. VARS1 against the other cytoplasmic aminoacyl-tRNA synthetases === 
+VARS1    6p21.33          reads per library     11 to    629 | median CPM     0.21 | raw counts: 14 472 17 16 38 17 16 18 18 629 11 62 25 282 16 11 
+the 19 other synthetases: median CPM from 12.0 (CARS1) to 340.4 (GARS1) 
+VARS1 median CPM 0.21, which is 56-fold below the lowest of the others 
+VARS1 in its three highest libraries (2, 10, 14): 3.3 to 8.0 CPM, still 1.5-fold or more below the lowest of the others 
+
+=== 7. A second region with alternate haplotype sequences in GRCh38 (17q21.31) === 
+KANSL1   17q21.31         reads per library      1 to      8 | median CPM     0.02 | raw counts: 1 1 2 1 1 4 4 2 1 3 4 2 8 4 2 2 
+MAPT     17q21.31         reads per library      0 to      6 | median CPM     0.02 | raw counts: 6 3 3 5 6 1 0 0 4 1 0 2 6 4 0 1 
+NSF      17q21.31         reads per library      0 to     16 | median CPM     0.07 | raw counts: 4 9 7 10 5 0 2 12 6 5 5 16 12 1 7 7 
+ARL17A   17q21.31         reads per library      0 to      9 | median CPM     0.00 | raw counts: 1 8 0 1 0 4 0 0 0 0 1 1 9 0 1 0 
+ARL17B   not in the annotation 
+PLEKHM1  17q21.31         reads per library      0 to     11 | median CPM     0.07 | raw counts: 5 8 11 5 9 0 6 4 6 3 10 8 7 5 6 6 
+CRHR1    17q21.31         reads per library      0 to      0 | median CPM     0.00 | raw counts: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+LRRC37A  17q21.31         reads per library      0 to      4 | median CPM     0.02 | raw counts: 4 2 1 0 2 0 0 0 1 0 2 3 2 1 2 2 
+
+=== 8. Share of annotated genes passing the expression filter, by chromosome band on 6p === 
+6p21.1  genes  112 | passing the filter  58.9% 
+6p21.2  genes   55 | passing the filter  45.5% 
+6p21.3  genes  264 | passing the filter  27.3% 
+6p22.1  genes  143 | passing the filter  27.3% 
+6p22.2  genes   70 | passing the filter  47.1% 
+6p22.3  genes   73 | passing the filter  42.5% 
+all bands genes 36233 | passing the filter  44.3% 
